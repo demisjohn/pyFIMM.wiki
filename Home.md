@@ -1,7 +1,7 @@
 Welcome to the pyFIMM wiki!
 
-[[Examples]]
++ [[Examples]]
 
-Development:
+# Development:
 
-[[Coding Conventions]]
++ [[Coding Conventions]]
